@@ -1536,3 +1536,852 @@ p {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHRINE - Church Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <nav class="nav-left">
+                <a href="#">Home</a>
+                <a href="#">Pages</a>
+                <a href="#">Blog</a>
+                <a href="#">Sermons</a>
+            </nav>
+
+            <!-- CENTRE LOGO IMAGE PLACEHOLDER -->
+            <a href="#" class="nav-logo">
+                <!-- Insert logo image here -->
+                <img src="" alt="SHRINE Logo">
+            </a>
+
+            <nav class="nav-right">
+                <a href="#">Shop</a>
+                <a href="#">Contact</a>
+                <a href="#">Search</a>
+                <a href="#">Cart</a>
+            </nav>
+
+            <button class="mobile-menu">☰</button>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="container hero-container">
+
+            <!-- LEFT HERO CONTENT -->
+            <div class="hero-left">
+
+                <span class="hero-star">✦</span>
+
+                <div class="hero-small-image image-placeholder">
+                    <!-- Insert image -->
+                </div>
+
+                <h3>Energize Your Life</h3>
+                <p>Find inspiration through faith.</p>
+
+                <div class="hero-flower image-placeholder">
+                    <!-- Insert flower image -->
+                </div>
+
+                <div class="hero-bottom-text">
+                    <h4>Faith in Action,<br>Love in Motion</h4>
+                    <span class="round-arrow">↗</span>
+                </div>
+
+            </div>
+
+
+            <!-- CENTRE HERO IMAGE -->
+            <div class="hero-center">
+
+                <div class="hero-arch"></div>
+
+                <div class="hero-main-image image-placeholder">
+                    <!-- Insert central crucifix image -->
+                </div>
+
+                <a href="#" class="donate-button">
+                    DONATE
+                </a>
+
+            </div>
+
+
+            <!-- RIGHT HERO CONTENT -->
+            <div class="hero-right">
+
+                <span class="story-text">OUR STORY</span>
+
+                <div class="hero-right-image image-placeholder">
+                    <!-- Insert image -->
+                </div>
+
+                <h2>Spirituality<br>Souls</h2>
+
+                <p>
+                    Discover your spiritual journey
+                    and find peace in your life.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro container">
+
+        <div class="intro-title">
+            <h2>Faith in Action,<br>Love in Motion</h2>
+        </div>
+
+        <div class="intro-description">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Together we grow in faith,
+                spread love and create a stronger community.
+            </p>
+        </div>
+
+        <div class="intro-rating">
+            <h2>4.8/5</h2>
+            <span>★★★★★</span>
+            <small>Community Rating</small>
+        </div>
+
+    </section>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome container">
+
+        <div class="welcome-images">
+
+            <div class="welcome-img-one image-placeholder">
+                <!-- Insert first church image -->
+            </div>
+
+            <div class="welcome-img-two image-placeholder">
+                <!-- Insert second image -->
+            </div>
+
+        </div>
+
+        <div class="welcome-content">
+
+            <h2>We Call Praise<br>The Lord</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Discover the beauty of
+                faith and worship.
+            </p>
+
+            <div class="welcome-feature">
+                <span class="feature-icon">♧</span>
+                <div>
+                    <h3>Place Of Heaven Church In Earth</h3>
+                    <p>Find peace and belonging in our church.</p>
+                </div>
+            </div>
+
+            <div class="welcome-feature">
+                <span class="feature-icon">♧</span>
+                <div>
+                    <h3>You Can Become A Volunteer</h3>
+                    <p>Join us and make a difference.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PINK BANNER -->
+    <section class="banner container">
+
+        <div class="banner-profiles">
+            <div class="profile-placeholder image-placeholder"></div>
+            <div class="profile-placeholder image-placeholder"></div>
+            <div class="profile-placeholder image-placeholder"></div>
+            <div class="profile-placeholder image-placeholder"></div>
+        </div>
+
+        <h3>
+            Building Bridges Of Faith, Reaching<br>
+            Hearts With Love.
+        </h3>
+
+        <a href="#" class="button dark-button">JOIN US</a>
+
+    </section>
+
+
+    <!-- FAITHFUL HEARTS -->
+    <section class="faithful container">
+
+        <div class="faithful-content">
+
+            <h2>Faithful Hearts,<br>Compassionate Hands</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. We believe in helping
+                others and spreading kindness.
+            </p>
+
+            <a href="#" class="button outline-button">READ MORE</a>
+
+            <p class="faithful-quote">
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Love is the foundation
+                of everything we do.
+            </p>
+
+            <strong>✦ Martin Luther</strong>
+
+        </div>
+
+        <div class="faithful-image image-placeholder">
+            <!-- Insert Bible / rosary image -->
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about container">
+
+        <div class="about-left">
+
+            <div class="about-decoration image-placeholder">
+                <!-- Optional decorative image -->
+            </div>
+
+            <h2>Unleash The Potential<br>Of About Us</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. We create a community
+                where everyone belongs.
+            </p>
+
+            <div class="about-main-image image-placeholder">
+                <!-- Insert church building image -->
+            </div>
+
+            <p>
+                Discover our journey and the values
+                that make our community special.
+            </p>
+
+            <a href="#" class="button dark-button">READ MORE</a>
+
+        </div>
+
+        <div class="about-right">
+
+            <div class="about-second-image image-placeholder">
+                <!-- Insert communion image -->
+            </div>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Together we celebrate
+                faith, hope and love.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION SECTION -->
+    <section class="mission container">
+
+        <div class="mission-heading">
+
+            <h2>Your Satisfaction Is<br>Our Mission</h2>
+
+            <p>
+                We are dedicated to serving our community
+                through faith, love and compassion.
+            </p>
+
+        </div>
+
+        <div class="mission-grid">
+
+            <article class="mission-card active">
+                <span class="mission-icon">♧</span>
+                <h3>Our Churches</h3>
+                <p>Find a place to belong.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article class="mission-card">
+                <span class="mission-icon">♙</span>
+                <h3>Our Worship</h3>
+                <p>Come together in prayer.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article class="mission-card">
+                <span class="mission-icon">♡</span>
+                <h3>Our Counselling</h3>
+                <p>Care and support for all.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article class="mission-card">
+                <span class="mission-icon">✧</span>
+                <h3>Our Ministry</h3>
+                <p>Serve with an open heart.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- GROWTH SECTION -->
+    <section class="growth container">
+
+        <div class="growth-content">
+
+            <h2>Growing Stronger In<br>God's Our Work</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. We believe that together
+                we can make the world a better place.
+            </p>
+
+            <ul>
+                <li>Grow together through faith</li>
+                <li>Support families and neighbours</li>
+                <li>Make a difference in our community</li>
+            </ul>
+
+            <a href="#" class="button dark-button">LEARN MORE</a>
+
+        </div>
+
+        <div class="growth-images">
+
+            <div class="growth-main-image image-placeholder">
+                <!-- Insert main image -->
+            </div>
+
+            <div class="growth-small-image image-placeholder">
+                <!-- Insert smaller image -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMBERS SECTION -->
+    <section class="members container">
+
+        <div class="section-heading">
+
+            <h2>Feel God Closer To<br>Your Members</h2>
+
+            <p>
+                Meet our dedicated members who inspire
+                and guide our church community.
+            </p>
+
+        </div>
+
+        <div class="member-grid">
+
+            <article class="member-card">
+                <div class="member-image image-placeholder">
+                    <!-- Pastor image -->
+                </div>
+                <h3>Yonda Sanders</h3>
+                <small>Senior Pastor</small>
+            </article>
+
+            <article class="member-card">
+                <div class="member-image image-placeholder">
+                    <!-- Pastor image -->
+                </div>
+                <h3>Ronnie Ferrell</h3>
+                <small>Church Minister</small>
+            </article>
+
+            <article class="member-card">
+                <div class="member-image image-placeholder">
+                    <!-- Pastor image -->
+                </div>
+                <h3>Lari Vega</h3>
+                <small>Community Leader</small>
+            </article>
+
+            <article class="member-card">
+                <div class="member-image image-placeholder">
+                    <!-- Pastor image -->
+                </div>
+                <h3>Annie Trevino</h3>
+                <small>Church Minister</small>
+            </article>
+
+        </div>
+
+        <a href="#" class="button dark-button centered">
+            ALL TEAM MEMBERS
+        </a>
+
+        <div class="member-decoration image-placeholder">
+            <!-- Optional decorative image -->
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS SECTION -->
+    <section class="events container">
+
+        <div class="section-heading">
+
+            <h2>See Our All<br>Events</h2>
+
+            <p>
+                Stay updated with our upcoming events
+                and community gatherings.
+            </p>
+
+        </div>
+
+        <div class="event-grid">
+
+            <article class="event-card">
+
+                <div class="event-image image-placeholder">
+                    <!-- Event image -->
+                </div>
+
+                <div class="event-content">
+                    <small>◷ UPCOMING EVENT</small>
+                    <h3>Mindfulness Meditation</h3>
+                    <p>Discover peace and inner happiness.</p>
+                    <a href="#" class="button dark-button">JOIN NOW</a>
+                </div>
+
+            </article>
+
+            <article class="event-card">
+
+                <div class="event-image image-placeholder">
+                    <!-- Event image -->
+                </div>
+
+                <div class="event-content">
+                    <small>◷ UPCOMING EVENT</small>
+                    <h3>The Positive Aura Seminar</h3>
+                    <p>Find inspiration and positivity.</p>
+                    <a href="#" class="button dark-button">JOIN NOW</a>
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="slider-dots">
+            <span class="active-dot"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </section>
+
+
+    <!-- ARTICLES SECTION -->
+    <section class="articles container">
+
+        <div class="section-heading">
+
+            <h2>Our Latest<br>Articles</h2>
+
+            <p>
+                Explore our latest stories, insights
+                and inspirational articles.
+            </p>
+
+        </div>
+
+        <div class="featured-articles">
+
+            <div class="featured-image image-placeholder">
+
+                <div class="featured-text">
+                    <small>FEATURED</small>
+                    <h3>Growing Together<br>In God's Word</h3>
+                    <p>Discover the power of faith.</p>
+                </div>
+
+            </div>
+
+            <div class="subscribe-card">
+
+                <h3>Subscribe To Church</h3>
+
+                <p>
+                    Stay connected with our community
+                    and receive inspiring updates.
+                </p>
+
+                <a href="#" class="button dark-button">SUBSCRIBE</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="article-grid">
+
+            <article class="article-card">
+                <div class="article-image image-placeholder"></div>
+                <h3>Baptism Sunday Of Church</h3>
+                <p>Celebrating a journey of faith.</p>
+                <small>Church Journal</small>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image image-placeholder"></div>
+                <h3>Baptism Sunday Of Church</h3>
+                <p>Celebrating a journey of faith.</p>
+                <small>Church Journal</small>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image image-placeholder"></div>
+                <h3>Baptism Sunday Of Church</h3>
+                <p>Celebrating a journey of faith.</p>
+                <small>Church Journal</small>
+            </article>
+
+        </div>
+
+        <div class="pagination">
+            <span class="current-page">1</span>
+            <span>2</span>
+            <span>→</span>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div class="footer-logo">
+                    <!-- Insert footer logo image -->
+                    <img src="" alt="SHRINE Logo">
+                </div>
+
+                <p>
+                    A community built on faith, hope
+                    and love. Growing together every day.
+                </p>
+
+            </div>
+
+
+            <div class="footer-grid">
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="#">Home</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Our Events</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <a href="#">Our Mission</a>
+                    <a href="#">Our Team</a>
+                    <a href="#">Our Services</a>
+                    <a href="#">Blog</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <a href="#">Help Centre</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+
+                <div class="footer-column newsletter">
+                    <h3>Subscribe To Our Newsletter</h3>
+                    <p>Get updates and inspiration.</p>
+
+                    <input type="email" placeholder="Your email address">
+
+                    <a href="#" class="button pink-button">SUBSCRIBE</a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>Copyright © 2024 SHRINE. All Rights Reserved.</p>
+
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">◎</a>
+                    <a href="#">𝕏</a>
+                    <a href="#">in</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+$primary: #292624;
+$secondary: #77716c;
+$cream: #f5f0e9;
+$white: #ffffff;
+$pink: #fbe6e2;
+$accent: #b83c5a;
+$dark: #191919;
+$placeholder: #c9c1bc;
+
+$heading-font: "Playfair Display", Georgia, serif;
+$body-font: "DM Sans", Arial, sans-serif;
+
+$container-width: 1120px;
+
+
+
+
+
+
+
+@use "variables" as *;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $body-font;
+    color: $primary;
+    background: $white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min($container-width, calc(100% - 60px));
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+    font-family: $heading-font;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 27px;
+}
+
+p {
+    color: $secondary;
+    font-size: 11px;
+}
+
+.image-placeholder {
+    background: $placeholder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .6px;
+}
+
+.dark-button {
+    background: $dark;
+    color: $white;
+}
+
+.outline-button {
+    border: 1px solid #dedbd5;
+    color: $primary;
+}
+
+.pink-button {
+    background: $accent;
+    color: $white;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        width: 40%;
+        font-size: 10px;
+    }
+}
+
+.centered {
+    display: block;
+    width: max-content;
+    margin: 25px auto;
+}
+
+
+
+
+
+
+
+@use "variables" as *;
+
+.header {
+    height: 75px;
+    background: $cream;
+}
+
+.navbar {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    a {
+        font-size: 9px;
+        text-transform: uppercase;
+        letter-spacing: .5px;
+    }
+}
+
+.nav-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.mobile-menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+
