@@ -111,4 +111,95 @@ python -m unittest tests/test_endpoints.py        # End-to-end integration smoke
 ├── run.py                     # Server entry point
 ├── requirements.txt           # Python dependencies
 └── README.md                  # Project documentation
+
+
+
+
+
+
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-cream py-3 site-navbar">
+  <div class="container">
+    <!-- Logo (Left on Mobile, Centered on Desktop) -->
+    <a class="navbar-brand mx-lg-auto order-1 order-lg-2" href="#">
+      <img src="assets/images/logo.png" alt="Shrine Logo" class="navbar-logo img-fluid">
+    </a>
+
+    <!-- Hamburger Toggler (Right on Mobile, Hidden on Desktop) -->
+    <button class="navbar-toggler order-2 border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible Content (Split Left & Right on Desktop) -->
+    <div class="collapse navbar-collapse order-3 order-lg-1" id="mainNav">
+      <!-- Left Nav Links -->
+      <ul class="navbar-nav me-lg-auto mb-2 mb-lg-0 gap-lg-3 text-center text-lg-start">
+        <li class="nav-item"><a class="nav-link header-01 active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link header-01" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link header-01" href="#mission">Ministries</a></li>
+      </ul>
+
+      <!-- Right Nav Links + Actions -->
+      <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0 gap-lg-3 align-items-center text-center text-lg-start">
+        <li class="nav-item"><a class="nav-link header-01" href="#events">Events</a></li>
+        <li class="nav-item"><a class="nav-link header-01" href="#articles">Articles</a></li>
+        <li class="nav-item d-flex align-items-center gap-3 mt-2 mt-lg-0">
+          <a href="#" class="text-dark" aria-label="Search"><i class="bi bi-search"></i></a>
+          <a href="#" class="btn btn-dark-custom btn-sm">Donate</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
 ```
+
+
+
+
+
+// Navbar Section
+.site-navbar {
+  position: relative;
+
+  .navbar-logo {
+    max-height: 44px;
+    width: auto;
+    display: block;
+  }
+
+  .nav-link {
+    color: $text-dark;
+    transition: color 0.2s ease;
+
+    &:hover,
+    &.active {
+      color: $accent-pink;
+    }
+  }
+
+  // Center logo precisely on desktop (992px+)
+  @media (min-width: 992px) {
+    .navbar-brand {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      margin: 0;
+      z-index: 2;
+    }
+
+    .navbar-collapse {
+      width: 100%;
+    }
+  }
+
+  // Mobile dropdown spacing
+  @media (max-width: 991.98px) {
+    .navbar-collapse {
+      padding-top: 1rem;
+      margin-top: 0.75rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.08);
+    }
+  }
+}
