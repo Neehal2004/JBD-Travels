@@ -1227,3 +1227,312 @@ python -m unittest tests/test_endpoints.py        # End-to-end integration smoke
 </body>
 </html>
 
+
+
+
+
+
+
+
+
+
+
+
+$primary: #282622;
+$secondary: #77736d;
+$cream: #f5f1e9;
+$white: #ffffff;
+$pink: #f9e5e1;
+$accent: #b83c5a;
+$dark: #171817;
+
+$heading-font: "Playfair Display", Georgia, serif;
+$body-font: "DM Sans", Arial, sans-serif;
+
+$container-width: 1120px;
+
+
+
+
+
+
+
+
+
+
+
+
+
+@use "variables" as *;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $body-font;
+    color: $primary;
+    background: $white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: min($container-width, calc(100% - 64px));
+    margin: auto;
+}
+
+h1, h2, h3 {
+    font-family: $heading-font;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(25px, 3vw, 32px);
+    margin-bottom: 18px;
+}
+
+p {
+    color: $secondary;
+    font-size: 11px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.dark-button {
+    background: $dark;
+    color: $white;
+}
+
+.outline-button {
+    border: 1px solid #dedbd5;
+}
+
+.pink-button {
+    background: $accent;
+    color: $white;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+
+    p {
+        width: 38%;
+    }
+}
+
+.centered {
+    display: block;
+    width: max-content;
+    margin: 30px auto;
+}
+
+
+
+
+
+
+
+
+
+@use "variables" as *;
+
+/* HEADER */
+
+.header {
+    height: 75px;
+    background: $white;
+}
+
+.navbar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: $heading-font;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.logo-icon {
+    width: 28px;
+    height: 28px;
+    border: 1px solid $primary;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.navigation,
+.right-nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+.right-nav a:last-child {
+    color: $accent;
+}
+
+.menu-button {
+    display: none;
+}
+
+
+/* HERO */
+
+.hero {
+    height: 600px;
+    position: relative;
+    background: #f5f1e9;
+    overflow: hidden;
+}
+
+.hero-inner {
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.hero-left {
+    position: relative;
+    z-index: 2;
+    width: 180px;
+    padding-top: 45px;
+
+    > img {
+        width: 85px;
+        height: 100px;
+        margin: 15px 0 8px;
+        border-radius: 50% 50% 10px 10px;
+    }
+
+    h3 {
+        font-size: 13px;
+    }
+
+    p {
+        font-size: 9px;
+    }
+
+    .hero-star {
+        font-size: 23px;
+    }
+}
+
+.flower {
+    margin-top: 35px;
+
+    img {
+        width: 100px;
+        height: 85px;
+        border-radius: 50%;
+    }
+}
+
+.hero-left h4 {
+    font: 600 13px $heading-font;
+    margin-top: 5px;
+}
+
+.hero-center {
+    position: absolute;
+    width: 48%;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-cross-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.donate-button {
+    position: absolute;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: $dark;
+    color: $white;
+    font-size: 9px;
+}
+
+.hero-right {
+    position: relative;
+    z-index: 2;
+    width: 180px;
+    padding-top: 70px;
+
+    img {
+        width: 80px;
+        height: 115px;
+        margin: 10px 0;
+        margin-left: auto;
+        border-radius: 45% 45% 5px 5px;
+    }
+
+    h2 {
+        font-size: 25px;
+        margin: 12px 0;
+    }
+
+    p {
+        font-size: 10px;
+    }
+}
+
+.story-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+
+
