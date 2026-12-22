@@ -119,87 +119,526 @@ python -m unittest tests/test_endpoints.py        # End-to-end integration smoke
 
 
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg bg-cream py-3 site-navbar">
-  <div class="container">
-    <!-- Logo (Left on Mobile, Centered on Desktop) -->
-    <a class="navbar-brand mx-lg-auto order-1 order-lg-2" href="#">
-      <img src="assets/images/logo.png" alt="Shrine Logo" class="navbar-logo img-fluid">
-    </a>
 
-    <!-- Hamburger Toggler (Right on Mobile, Hidden on Desktop) -->
-    <button class="navbar-toggler order-2 border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Collapsible Content (Split Left & Right on Desktop) -->
-    <div class="collapse navbar-collapse order-3 order-lg-1" id="mainNav">
-      <!-- Left Nav Links -->
-      <ul class="navbar-nav me-lg-auto mb-2 mb-lg-0 gap-lg-3 text-center text-lg-start">
-        <li class="nav-item"><a class="nav-link header-01 active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link header-01" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link header-01" href="#mission">Ministries</a></li>
-      </ul>
+    <title>SHRINE - Church Website</title>
 
-      <!-- Right Nav Links + Actions -->
-      <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0 gap-lg-3 align-items-center text-center text-lg-start">
-        <li class="nav-item"><a class="nav-link header-01" href="#events">Events</a></li>
-        <li class="nav-item"><a class="nav-link header-01" href="#articles">Articles</a></li>
-        <li class="nav-item d-flex align-items-center gap-3 mt-2 mt-lg-0">
-          <a href="#" class="text-dark" aria-label="Search"><i class="bi bi-search"></i></a>
-          <a href="#" class="btn btn-dark-custom btn-sm">Donate</a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-```
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✝</span>
+                <span>SHRINE<small>CHURCH</small></span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#">Home</a>
+                <a href="#faith">Faith</a>
+                <a href="#blog">Blog</a>
+                <a href="#events">Sermons</a>
+            </nav>
+
+            <nav class="right-nav">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#">●</a>
+            </nav>
+
+            <a href="#menu" class="menu-button">☰</a>
+
+        </div>
+    </header>
 
 
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-left">
+                <span class="star">✦</span>
+
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300" alt="Church member">
+
+                <h3>Enlighten Your Life</h3>
+            </div>
+
+            <div class="hero-right">
+                <span class="eyebrow">OUR STORY</span>
+
+                <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=300" alt="Church gathering">
+
+                <h2>Spirituality<br>Souls</h2>
+
+                <p>Find peace, purpose and a community that walks with you.</p>
+            </div>
+
+        </div>
+
+        <div class="cross-scene">
+            <div class="cross-vertical"></div>
+            <div class="cross-horizontal"></div>
+            <span class="cross-symbol">✝</span>
+        </div>
+
+        <div class="container hero-bottom">
+
+            <div class="hero-caption">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300" alt="Flowers">
+                <h3>Faith in Action,<br>Love in Motion</h3>
+            </div>
+
+            <a href="#donate" class="donate-button">DONATE</a>
+
+        </div>
+
+    </section>
 
 
+    <!-- INTRODUCTION -->
+    <section class="intro container" id="faith">
 
-// Navbar Section
-.site-navbar {
-  position: relative;
+        <h1>Faith in Action,<br><em>Love in Motion</em></h1>
 
-  .navbar-logo {
-    max-height: 44px;
-    width: auto;
-    display: block;
-  }
+        <p>
+            Our congregation is united by a simple belief:
+            love is at the heart of everything. Join us as
+            we grow in faith, serve our neighbours and
+            make a lasting difference.
+        </p>
 
-  .nav-link {
-    color: $text-dark;
-    transition: color 0.2s ease;
+        <div class="rating">
+            <h2>4.8/5</h2>
+            <span>★★★★★</span>
+            <small>Community rating</small>
+        </div>
 
-    &:hover,
-    &.active {
-      color: $accent-pink;
-    }
-  }
+    </section>
 
-  // Center logo precisely on desktop (992px+)
-  @media (min-width: 992px) {
-    .navbar-brand {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      margin: 0;
-      z-index: 2;
-    }
 
-    .navbar-collapse {
-      width: 100%;
-    }
-  }
+    <!-- WELCOME SECTION -->
+    <section class="welcome container" id="about">
 
-  // Mobile dropdown spacing
-  @media (max-width: 991.98px) {
-    .navbar-collapse {
-      padding-top: 1rem;
-      margin-top: 0.75rem;
-      border-top: 1px solid rgba(0, 0, 0, 0.08);
-    }
-  }
-}
+        <div class="welcome-images">
+            <img src="https://images.unsplash.com/photo-1438032005730-c779502df39b?w=600" alt="Church architecture">
+
+            <img src="https://images.unsplash.com/photo-1548625361-ec853f9c7f3d?w=600" alt="Church interior">
+        </div>
+
+        <div class="welcome-content">
+
+            <span class="eyebrow">WELCOME</span>
+
+            <h2>We Call Praise<br>The Lord</h2>
+
+            <div class="feature">
+                <h3>Place Of Heaven Church In Earth</h3>
+                <p>A welcoming home for worship, reflection and fellowship.</p>
+            </div>
+
+            <div class="feature">
+                <h3>You Can Become A Volunteer</h3>
+                <p>Share your gifts and help our community flourish.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PINK BANNER -->
+    <section class="banner container">
+
+        <div class="avatar-stack">
+            <span>✦</span>
+            <span>✝</span>
+            <span>♡</span>
+        </div>
+
+        <h3>
+            Building Bridge Of Faith, Reaching<br>
+            Hearts With Love.
+        </h3>
+
+        <a href="#contact" class="button dark-button">JOIN US</a>
+
+    </section>
+
+
+    <!-- FAITHFUL HEARTS -->
+    <section class="split-section container">
+
+        <div class="split-content">
+
+            <h2>Faithful Hearts,<br>Compassionate Hands</h2>
+
+            <p>
+                We are called to serve with kindness,
+                care for one another and bring hope
+                to those who need it most.
+            </p>
+
+            <a href="#about" class="button outline-button">READ MORE</a>
+
+            <small>Love one another as I have loved you.</small>
+
+            <strong>— Martin Luther</strong>
+
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800"
+            alt="Bible and rosary"
+        >
+
+    </section>
+
+
+    <!-- ABOUT US -->
+    <section class="about-section container">
+
+        <div class="about-content">
+
+            <h2>Unleash The Potential<br>Of About Us</h2>
+
+            <p>
+                Discover a community where every person
+                is valued and every story matters.
+                Together, we make room for faith to grow.
+            </p>
+
+            <a href="#about" class="button dark-button">READ MORE</a>
+
+            <img
+                src="https://images.unsplash.com/photo-1438032005730-c779502df39b?w=700"
+                alt="Historic church"
+            >
+
+        </div>
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700"
+                alt="Communion elements"
+            >
+
+            <p>
+                Gather in faith, celebrate in hope,
+                and find strength in our shared traditions.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION -->
+    <section class="mission container">
+
+        <h2>Your Satisfaction Is<br>Our Mission</h2>
+
+        <div class="mission-grid">
+
+            <article>
+                <span>♧</span>
+                <h3>Our Churches</h3>
+                <p>A place to belong and believe.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article>
+                <span>♙</span>
+                <h3>Our Worship</h3>
+                <p>Come together in prayer.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article>
+                <span>♡</span>
+                <h3>Our Counseling</h3>
+                <p>Care and support for all.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+            <article>
+                <span>✧</span>
+                <h3>Our Ministry</h3>
+                <p>Serve with an open heart.</p>
+                <a href="#">READ MORE ↗</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- GROWTH -->
+    <section class="growth container">
+
+        <div class="growth-content">
+
+            <h2>Growing Stronger In<br>God's Our Work</h2>
+
+            <p>
+                Our mission is to inspire meaningful
+                connections and create a stronger
+                community through service, worship
+                and compassion.
+            </p>
+
+            <ul>
+                <li>Grow together through faith</li>
+                <li>Support families and neighbours</li>
+                <li>Make a difference in our community</li>
+            </ul>
+
+            <a href="#contact" class="button dark-button">LEARN MORE</a>
+
+        </div>
+
+        <div class="growth-images">
+
+            <img
+                src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600"
+                alt="Community prayer"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=500"
+                alt="People joining hands"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- TEAM MEMBERS -->
+    <section class="members container">
+
+        <div class="section-heading">
+
+            <h2>Feel God Closer To<br>Your Members</h2>
+
+            <p>
+                Meet the people who guide, support
+                and inspire our church family every day.
+            </p>
+
+        </div>
+
+        <div class="member-grid">
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="Pastor">
+                <h3>Yonda Sanders</h3>
+                <small>Senior Pastor</small>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Pastor">
+                <h3>Konane Ferret</h3>
+                <small>Church Minister</small>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Pastor">
+                <h3>Lari Vaga</h3>
+                <small>Community Leader</small>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400" alt="Pastor">
+                <h3>Jasna Trentino</h3>
+                <small>Church Minister</small>
+            </article>
+
+        </div>
+
+        <a href="#" class="button dark-button centered">ALL TEAM MEMBERS</a>
+
+    </section>
+
+
+    <!-- EVENTS -->
+    <section class="events container" id="events">
+
+        <div class="section-heading">
+
+            <h2>See Our All<br>Events</h2>
+
+            <p>
+                Stay connected with upcoming gatherings,
+                worship services and opportunities
+                to grow together.
+            </p>
+
+        </div>
+
+        <div class="event-grid">
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=500" alt="Church service">
+
+                <div>
+                    <small>COMMUNITY · 10:00 AM</small>
+                    <h3>Mindfulness Meditation</h3>
+                    <p>Find calm and renew your spirit.</p>
+                    <a href="#" class="button dark-button">JOIN NOW</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?w=500" alt="Bible study">
+
+                <div>
+                    <small>WORKSHOP · 11:30 AM</small>
+                    <h3>The Positive Aura Seminar</h3>
+                    <p>Discover a brighter way forward.</p>
+                    <a href="#" class="button dark-button">JOIN NOW</a>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- LATEST ARTICLES -->
+    <section class="articles container" id="blog">
+
+        <div class="section-heading">
+
+            <h2>Our Latest<br>Articles</h2>
+
+            <p>
+                Read reflections, stories and thoughtful
+                insights from our church community.
+            </p>
+
+        </div>
+
+        <div class="featured-article">
+
+            <img
+                src="https://images.unsplash.com/photo-1438032005730-c779502df39b?w=800"
+                alt="Church interior"
+            >
+
+            <div class="subscribe">
+                <h3>Subscribe To Church</h3>
+                <p>Receive updates, stories and inspiration in your inbox.</p>
+                <a href="#" class="button dark-button">SUBSCRIBE</a>
+            </div>
+
+        </div>
+
+        <div class="article-grid">
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1519491050282-cf00c82424b4?w=500" alt="Church">
+                <h3>Baptism Sunday Of Church</h3>
+                <p>A special day of faith, hope and new beginnings.</p>
+                <small>Church Journal</small>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1520637836862-4d197d17c34a?w=500" alt="Church">
+                <h3>Baptism Sunday Of Church</h3>
+                <p>Celebrating a beautiful journey of faith.</p>
+                <small>Church Journal</small>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1548625361-ec853f9c7f3d?w=500" alt="Church">
+                <h3>Baptism Sunday Of Church</h3>
+                <p>Moments that bring our community closer.</p>
+                <small>Church Journal</small>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-icon">✝</span>
+                    <span>SHRINE<small>CHURCH</small></span>
+                </a>
+
+                <p>
+                    A community of faith, love and service.<br>
+                    Growing together, walking together.
+                </p>
+
+            </div>
+
+            <div class="footer-grid">
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="#">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#events">Events</a>
+                </div>
+
+                <div>
+                    <h3>Our Church</h3>
+                    <a href="#">Our Mission</a>
+                    <a href="#">Our Team</a>
+                    <a href="#">Donate</a>
+                </div>
+
+                <div>
+                    <h3>Support</h3>
+                    <a href="#">Contact</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div>
+                    <h3>Newsletter For Inspiration</h3>
+                    <p>Get uplifting notes from our community.</p>
+                    <input type="email" placeholder="Your email address">
+                    <a href="#" class="button pink-button">SUBSCRIBE</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2024 SHRINE CHURCH. ALL RIGHTS RESERVED.</span>
+                <span>◎　f　𝕏　◎</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
